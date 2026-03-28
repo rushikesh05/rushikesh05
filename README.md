@@ -1,90 +1,52 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=10&height=220&section=header&text=Rushikesh%20Surywanshi&fontSize=65&animation=fadeIn" width="100%" />
 
-<!--
-**rushikesh05/rushikesh05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-<div style="text-align: center;">
-  <h1 style="font-size: 36px; font-weight: bold;">
-    <span style="display: inline-block; animation: pulse 1.5s infinite;">Hey there 👋, I'm Rushikesh Surywanshi!</span>
-  </h1>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF4500&center=true&vCenter=true&width=550&lines=MCA+Graduate+%7C+Java+Full+Stack+Learner;Spring+Boot+%26+Security+Aspirant;Building+Software+Solutions;" alt="Typing SVG" />
 </div>
 
+---
 
+### 🛠️ Tech Stack & Skills
 
-Welcome to my GitHub profile! 😄 Feel free to explore my repositories and projects. Here's a little about me:
+<div align="center">
 
-- 🔭 I’m currently working on expanding my coding skills and contributing to  projects.
-- 🔭 I’m currently working on expanding my coding skills by practicing Data Structures and Algorithms on platforms like LeetCode.
-- 🌱 I’m also diving deep into various technologies, including web development tools and data analysis techniques.
-- 👯 I’m looking to collaborate on exciting projects that challenge me and allow me to learn and grow.
-- 🤔 I’m always open to help and guidance from the community, whether it's coding-related or tech discussions.
-- 📫 You can reach me through email at [rushikeshsurywanshi007@gmail.com](mailto:rushikeshsurywanshi007@gmail.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/rushikesh-surywanshi/).
+| Category | Skills & Tools |
+| :--- | :--- |
+| **Backend** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=spring-security&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) |
+| **Database** | ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white) |
 
+</div>
 
-## ⚡ Technologies
+---
 
-### Languages:
+### 📊 GitHub Activity
+<div align="center">
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=rushikesh05&show_icons=true&theme=gotham&include_all_commits=true&count_private=true&title_color=FF4500&icon_color=FF4500" alt="Stats Card" height="175px"/>
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=rushikesh05&layout=compact&theme=gotham&title_color=FF4500" alt="Top Langs" height="175px"/>
+</div>
 
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c)&nbsp;&nbsp;
-![Java](https://img.shields.io/badge/-Java-E34A86?style=flat-square&logo=openjdk)&nbsp;&nbsp;
-![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python)&nbsp;&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)&nbsp;&nbsp;
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)&nbsp;&nbsp;
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3)&nbsp;&nbsp;
-![MySQL](https://img.shields.io/badge/-MySQL-black?style=flat-square&logo=mysql)&nbsp;&nbsp;
-![PHP](https://img.shields.io/badge/-PHP-Gray?style=flat-square&logo=php)
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rushikesh05&theme=gotham&fire=FF4500&sideNums=FF4500&sideLabels=FF4500&dates=FF4500" alt="GitHub Streak" />
+</div>
 
+---
 
-### Libraries & Framework :
-
-![React](https://img.shields.io/badge/-React-black?style=flat-square&logo=react) &nbsp;&nbsp;
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-563D7C?style=flat-square&logo=bootstrap) &nbsp;&nbsp;
-![Nodejs](https://img.shields.io/badge/-Nodejs-black?style=flat-square&logo=Node.js) &nbsp;&nbsp;
-<a href="#"><img alt="MongoDB" src ="https://img.shields.io/badge/MongoDB-%234ea94b.svg?logo=mongodb&logoColor=white"></a>
-
-### Cloud Tools:
-
-<a href="#"><img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-%23327FC7.svg?logo=github&logoColor=white"></a> &nbsp;&nbsp;
-![Amazon AWS](https://img.shields.io/badge/Amazon%20AWS-232F3E?style=flat-square&logo=amazon-aws)&nbsp;&nbsp;
-![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-232F7E?style=flat-square&logo=microsoft-azure)&nbsp;&nbsp;
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-black?style=flat-square&logo=google-cloud)&nbsp;&nbsp;
-![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)&nbsp;&nbsp;
-
-
-
-### Connect with me🌐
-<div align="left">
-  <a href="https://www.youtube.com/c/RushikeshSuryawanshi" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
+### 🤝 Let's Connect
+<div align="center">
+  <a href="https://www.linkedin.com/in/rushikesh-surywanshi/">
+    <img src="https://img.shields.io/static/v1?label=&message=LinkedIn&color=FF4500&style=for-the-badge&logo=linkedin&logoColor=white" height="35" />
   </a>
-  <a href="https://www.instagram.com/thenameisrushi07/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
+  &nbsp;
+  <a href="mailto:rushikeshsurywanshi007@gmail.com">
+    <img src="https://img.shields.io/static/v1?label=&message=Gmail&color=D14836&style=for-the-badge&logo=gmail&logoColor=white" height="35" />
   </a>
-  <a href="Nishitbaria@gmail.com" target="_blank">
-  <a href="https://www.linkedin.com/in/rushikesh-surywanshi/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="https://twitter.com/Nishitbaria1" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitter logo"  />
+  &nbsp;
+  <a href="https://www.youtube.com/c/RushikeshSuryawanshi">
+    <img src="https://img.shields.io/static/v1?label=&message=YouTube&color=FF0000&style=for-the-badge&logo=youtube&logoColor=white" height="35" />
   </a>
 </div>
 
+---
 
-<br>
-
-  
-Feel free to connect with me and explore my work. Whether it's unraveling data patterns or crafting web solutions, I'm always up for the challenge. Happy coding! 🚀
-
-
-
+> "Simplicity is the soul of efficiency." — **Austin Freeman**
