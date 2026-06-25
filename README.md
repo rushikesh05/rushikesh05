@@ -213,7 +213,7 @@
   <p><code>> tail -f /var/log/mindset.log</code></p>
   <blockquote>
     <p><i>"Simplicity is the soul of efficiency."</i></p>
-    <p align="right">— <b>Austin Freeman</b></p>
+    <p align="right">— <b>__________---__________--</b></p>
   </blockquote>
 </div>
 
