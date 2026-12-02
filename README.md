@@ -4,7 +4,7 @@
 
 <div align="center">
   <!-- TERMINAL HEADER -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:FF4500&height=220&section=header&text=RUSHIKESH%20SURYAWANSHI&fontSize=55&fontAlign=50&fontAlignY=45&fontColor=ffffff&animation=fadeIn&desc=SOFTWARE_ENGINEER%20%E2%9C%A6%20DATA_ANALYST&descAlign=50&descAlignY=65&descSize=16&descColor=FF4500" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:FF4500&height=220&section=header&text=RUSHIKESH%20SURYWANSHI&fontSize=55&fontAlign=50&fontAlignY=45&fontColor=ffffff&animation=fadeIn&desc=SOFTWARE_ENGINEER%20%E2%9C%A6%20DATA_ANALYST&descAlign=50&descAlignY=65&descSize=16&descColor=FF4500" width="100%" />
 
   <br><br>
 
